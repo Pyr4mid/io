@@ -385,3 +385,7 @@ main{padding:16px 0 40px}
 .home-tag{font-size:15.5px;color:var(--muted);margin-top:8px;max-width:44ch}
 .home-search{margin-top:22px;width:100%;max-width:440px;justify-content:center}
 @media (min-width:760px){ .home-hero{padding:56px 40px 46px} }
+
+/* ===== minimal footer (home) ===== */
+.site-foot--minimal{background:transparent;color:var(--muted);margin-top:24px;padding:8px 0 22px;border-top:0}
+.foot-credit{font-size:12px;text-align:center;color:var(--muted)}
