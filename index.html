@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">تجاوز إلى المحتوى</a>
@@ -23,7 +23,6 @@
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">
       <a class="nav-link is-active" href="index.html">الرئيسية</a>
-      <a class="nav-link" href="category.html">الأقسام</a>
       <a class="nav-link" href="about.html">عن الموقع</a>
     </nav>
     <div class="head-tools">
@@ -36,37 +35,15 @@
 
 <main id="main">
   <div class="wrap">
-    <section class="hero">
-      <p class="eyebrow">مرحبًا بك في CYBER HUB</p>
-      <h1>تطبيقات وأدوات وبرمجيات تقنية في مكان واحد</h1>
-      <p class="lead">تطبيقات البرمجة والتطوير، وأدوات الأمن السيبراني، وبيئات Linux وTermux، والذكاء الاصطناعي، والهندسة العكسية، وتحليل التطبيقات، وأدوات إدارة الملفات، والمتصفحات، وخدمات VPN، وأنظمة التشغيل، والموارد التعليمية.</p>
-      <div class="hero-actions">
-        <a class="btn-primary" href="#cats">تصفح الأقسام</a>
-        <a class="btn-ghost" href="about.html">عن المنصة</a>
-      </div>
-      <form class="searchbar searchbar--slim" role="search" action="index.html" method="get">
+    <section class="home-hero">
+      <img class="home-logo" src="logo.svg" alt="CYBER HUB" width="84" height="84">
+      <h1 class="home-title">CYBER <span>HUB</span></h1>
+      <p class="home-tag">منصة عربية للتطبيقات والأدوات والبرمجيات التقنية.</p>
+      <form class="searchbar searchbar--slim home-search" role="search" action="category.html" method="get">
         <svg class="search-ico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
         <input id="search" type="search" name="q" placeholder="ابحث في التطبيقات…" aria-label="ابحث عن تطبيق">
         <button type="submit">بحث</button>
       </form>
-    </section>
-
-    <section class="section" id="cats">
-      <div class="sec-head">
-        <p class="eyebrow">تصفح حسب المجال</p>
-        <h2>الأقسام</h2>
-      </div>
-      <div class="cat-tiles" id="categories"></div>
-    </section>
-
-    <section class="section" id="latest">
-      <div class="sec-head">
-        <p class="eyebrow">جديد الموقع</p>
-        <h2>أحدث التطبيقات</h2>
-        <span class="chip-tag">الأحدث</span>
-      </div>
-      <div class="grid" id="apps" aria-live="polite"></div>
-      <div id="empty"></div>
     </section>
   </div>
 </main>
@@ -115,6 +92,6 @@
   </div>
 </footer>
 
-<script src="main.js?v=3" defer></script>
+<script src="main.js?v=4" defer></script>
 </body>
 </html>
